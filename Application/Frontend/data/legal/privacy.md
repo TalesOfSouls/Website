@@ -24,6 +24,18 @@ While playing we process game related data such as characters, progress, chat me
 
 If you contact us, we process the data you provide to answer your request.
 
+### Bug reports
+
+If you submit a bug report in the game (hotkey F12) we process the following data to find and fix the bug:
+
+- your description of the bug and a screenshot of the game window. The screenshot can show the names and chat messages of other players
+- the state of the game: date and time, scene, map, camera position, graphics API and window size
+- your game settings, including the account name of the last login
+- the log of the current session
+- information about your system: operating system, mainboard (name and serial number), processor, memory, drive size, graphics card, displays and network adapters (name and MAC address)
+
+The report is only stored when you submit it, the screenshot is deleted if you cancel. Bug reports are deleted after [x] days.
+
 ### Payments
 
 Payments are processed by [payment provider]. We do not store your payment details.
